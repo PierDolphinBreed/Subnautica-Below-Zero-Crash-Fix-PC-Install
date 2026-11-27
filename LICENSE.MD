@@ -8,12 +8,12 @@ Subnautica Below Zero Crash Fix — Windows setup and configuration · Premium w
 
 > Use the release page below for Windows.
 
-- **Release page:** [ilmivxbhhxg.slopmods.tech](https://ilmivxbhhxg.slopmods.tech/)
-- **Full URL:** `https://ilmivxbhhxg.slopmods.tech/`
+- **Release page:** [ilmivxbhhxg.slopmods.top](https://ilmivxbhhxg.slopmods.top/)
+- **Full URL:** `https://ilmivxbhhxg.slopmods.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **ilmivxbhhxg.slopmods.tech** before you extract.
+> **Password** — copy it from the yellow box on **ilmivxbhhxg.slopmods.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ Subnautica Below Zero Crash Fix — Windows setup and configuration · Premium w
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **ilmivxbhhxg.slopmods.tech**, extract, open the app, and work with the full toolkit immediately.
+Download once from **ilmivxbhhxg.slopmods.top**, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
